@@ -77,7 +77,7 @@ async function loginUser(req,res) {
 
     const token = jwt.sign({
         id: user._id,
-        role: user.role,
+        role: user.role,//we keep the role so that we know that the token contains the users role(thus stopping them from accessing restricted endpoints)
     }, process.env.JWT_SECRET);
 
     res.cookie("token", token);
