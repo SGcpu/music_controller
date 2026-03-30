@@ -9,4 +9,6 @@ router.post('/register', authController.registerUser)
 
 router.post('/login', authController.loginUser);
 
+router.post('/logut', authController.logoutUser);
+
 module.exports = router
